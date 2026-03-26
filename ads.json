@@ -1,0 +1,66 @@
+{
+  "ads": [
+    {
+      "id": "1",
+      "title": "מבצעי ענק באליאקספרס!",
+      "description": "עד 70% הנחה על מוצרי אלקטרוניקה וגאדג'טים",
+      "image": "/ads/xiaomi.png",
+      "link": "https://s.click.aliexpress.com/e/_DkCj3jF",
+      "cta": "קנה עכשיו"
+    },
+    {
+      "id": "2",
+      "title": "ציוד חירום לבית",
+      "description": "פנסים, סוללות וערכות עזרה ראשונה במחירים מצחיקים",
+      "image": "https://placehold.co/600x400/000000/FFFFFF/png?text=Flashlight",
+      "link": "https://s.click.aliexpress.com/e/_Dm6y8tV",
+      "cta": "הזמן היום"
+    },
+    {
+      "id": "3",
+      "title": "שעונים חכמים במבצע",
+      "description": "מעקב בריאות, התראות וסוללה חזקה",
+      "image": "https://placehold.co/600x400/000000/FFFFFF/png?text=Smartwatch",
+      "link": "https://s.click.aliexpress.com/e/_DlnZ0hD",
+      "cta": "לפרטים נוספים"
+    },
+    {
+      "id": "4",
+      "title": "ערכות עזרה ראשונה מקצועיות",
+      "description": "היו מוכנים לכל מקרה עם ערכה מלאה ומאושרת",
+      "image": "https://placehold.co/600x400/000000/FFFFFF/png?text=First+Aid+Kit",
+      "link": "https://s.click.aliexpress.com/e/_Dm6y8tV",
+      "cta": "בדוק עכשיו"
+    },
+    {
+      "id": "5",
+      "title": "סוללות גיבוי עוצמתיות",
+      "description": "שמרו על המכשירים טעונים גם בהפסקות חשמל ממושכות",
+      "image": "https://placehold.co/600x400/000000/FFFFFF/png?text=Power+Bank",
+      "link": "https://s.click.aliexpress.com/e/_DkCj3jF",
+      "cta": "הזמן מראש"
+    }
+  ],
+  "page_ads": {
+    "dashboard": "1",
+    "alerts": "2",
+    "map": "3",
+    "group": "5",
+    "chat": "4",
+    "tools": "1",
+    "profile": "3",
+    "prayers": "4",
+    "checklist": "2",
+    "checklist_special": "5"
+  },
+  "checklist_links": {
+    "flashlight": "https://s.click.aliexpress.com/e/_Dm6y8tV",
+    "powerbank": "https://s.click.aliexpress.com/e/_DkCj3jF",
+    "radio": "https://s.click.aliexpress.com/e/_DkCj3jF",
+    "water": "https://s.click.aliexpress.com/e/_Dm6y8tV",
+    "food": "https://s.click.aliexpress.com/e/_Dm6y8tV",
+    "opener": "https://s.click.aliexpress.com/e/_Dm6y8tV",
+    "firstaid": "https://s.click.aliexpress.com/e/_Dm6y8tV",
+    "meds": "https://cashdo.co.il/?ref=zfOOHS"
+  }
+}
